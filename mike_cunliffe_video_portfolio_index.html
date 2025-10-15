@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mike Cunliffe - Video Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #0b0b0b;
+      color: #f4f4f4;
+    }
+    header {
+      background: linear-gradient(to right, #000, #111);
+      text-align: center;
+      padding: 5rem 1rem;
+      opacity: 0;
+      animation: fadeIn 1.8s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    header h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 3rem;
+      letter-spacing: 1px;
+      font-weight: 600;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #aaa;
+      margin-top: 0.5rem;
+    }
+    section {
+      max-width: 1000px;
+      margin: 4rem auto;
+      padding: 0 1rem;
+    }
+    h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      border-bottom: 1px solid #333;
+      padding-bottom: 0.5rem;
+      margin-bottom: 2rem;
+    }
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 2rem;
+    }
+    iframe {
+      width: 100%;
+      aspect-ratio: 16/9;
+      border: none;
+      border-radius: 8px;
+    }
+    .about {
+      line-height: 1.6;
+      color: #ddd;
+    }
+    .resume-button {
+      display: inline-block;
+      background: #fff;
+      color: #000;
+      padding: 0.75rem 1.5rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 1rem;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+    .resume-button:hover {
+      background: #e0e0e0;
+      transform: translateY(-2px);
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #777;
+      border-top: 1px solid #222;
+    }
+    .contact-links a {
+      color: #f4f4f4;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+    .contact-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mike Cunliffe</h1>
+    <p>Video Editor & Producer</p>
+  </header>
+
+  <section id="reel">
+    <h2>Featured Reel</h2>
+    <iframe src="https://player.vimeo.com/video/REPLACE_WITH_VIMEO_ID_FEATURE?title=0&byline=0&portrait=0" allowfullscreen></iframe>
+  </section>
+
+  <section id="samples">
+    <h2>Selected Work</h2>
+    <div class="video-grid">
+      <iframe src="https://player.vimeo.com/video/REPLACE_WITH_VIMEO_ID_1?title=0&byline=0&portrait=0" allowfullscreen></iframe>
+      <iframe src="https://player.vimeo.com/video/REPLACE_WITH_VIMEO_ID_2?title=0&byline=0&portrait=0" allowfullscreen></iframe>
+      <iframe src="https://player.vimeo.com/video/REPLACE_WITH_VIMEO_ID_3?title=0&byline=0&portrait=0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p class="about">I'm a Birmingham-based video editor and producer with extensive experience crafting online content, as well as film and television work. My focus is on storytelling through clean edits, strong pacing, and striking visuals. I’ve led projects for major brands and creative studios, helping shape stories that resonate with audiences.</p>
+    <a href="resume.pdf" class="resume-button" download>Download Resume</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Let’s collaborate — reach out for editing work, production support, or creative consultation.</p>
+    <div class="contact-links">
+      <a href="mailto:yourname@email.com">Email</a> |
+      <a href="https://vimeo.com/yourvimeo">Vimeo</a> |
+      <a href="https://linkedin.com/in/yourlinkedin">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Mike Cunliffe. All rights reserved.</p>
+  </footer>
+</body>
+</html>
